@@ -14,9 +14,9 @@
 
 **We are going to use the command fos:user:create, provided by FOSUserBundle :**
 
-`$ php app/console fos:user:create
-Please choose a username:admin
-Please choose an email:admin@example.com
-Please choose a password:admin
-Created user admin`
+`$ php app/console fos:user:create`
+`Please choose a username:admin`
+`Please choose an email:admin@example.com`
+`Please choose a password:admin`
+`Created user admin`
 
