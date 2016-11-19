@@ -1,6 +1,9 @@
 # Welcome to the myAccountManager wiki!
 
 ## **How To Install and Configure**
+1. Clone the git repository from : `https://github.com/icechathuranga/myAccountManager.git`
+`git clone https://github.com/icechathuranga/myAccountManager.git `
+1. Navigate to your application folder
 1. Open app/config/parameters.yml
 1. Change database configurations accordingly.
 1. Run `php bin/console doctrine:database:create`
