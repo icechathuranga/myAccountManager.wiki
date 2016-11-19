@@ -24,6 +24,8 @@ Please choose a password:`admin`
 Created user admin
 
 ## Start your application
+Symfony leverages the internal PHP web server (available since PHP 5.4) to run applications while developing them. Therefore, running a Symfony application is a matter of browsing to the project directory and executing this command:
+
 `$ php bin/console server:run`
 
 ## You need to learn a bit of oAuth2
