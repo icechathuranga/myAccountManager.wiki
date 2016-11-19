@@ -23,6 +23,9 @@ Please choose an email:`admin@example.com`
 Please choose a password:`admin`
 Created user admin
 
+## Start your application
+`$ php bin/console server:run`
+
 ## You need to learn a bit of oAuth2
 
 You need to understand that there are different "ways" to "connect" with oAuth2 and retrieve an `access_token` that you will use to hit your API. They are well explained in this [Tankist blog post](http://blog.tankist.de/blog/2013/07/18/oauth2-explained-part-3-using-oauth2-with-your-bare-hands/) (read them all, they are just great).
